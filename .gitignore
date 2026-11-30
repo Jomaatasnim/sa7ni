@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.sqlite3
+backend/media/
+backend/staticfiles/
+.coverage
+htmlcov/
+.pytest_cache/
+node_modules/
