@@ -1191,3 +1191,133 @@ html[dir="rtl"] .side {
     font-size: larger;
 
 }
+/* ===== Back-end : chargement, pagination, formulaires (pas de style inline : CSP stricte) ===== */
+.sprite {
+  position: absolute
+}
+
+.still {
+  margin-top: 18px
+}
+
+/* pendant la vérification de session : ni le login ni l'app (évite un flash) */
+body.booting #auth,
+body.booting .layout {
+  visibility: hidden
+}
+
+.empty.loading {
+  animation: pulse 1.2s ease-in-out infinite
+}
+
+@keyframes pulse {
+  50% {
+    opacity: .55
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .empty.loading {
+    animation: none
+  }
+}
+
+.btn:disabled,
+.btn.busy {
+  opacity: .6;
+  cursor: progress
+}
+
+.btn.more {
+  width: auto;
+  min-width: 200px;
+  margin: 24px auto 0;
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--or2);
+  border: 2px solid var(--or)
+}
+
+.btn.more:hover {
+  background: var(--or);
+  color: #fff
+}
+
+body.night .btn.more {
+  color: var(--or)
+}
+
+.linkbtn {
+  display: block;
+  margin: 10px 0 0 auto;
+  background: none;
+  border: 0;
+  color: var(--or2);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer
+}
+
+html[dir="rtl"] .linkbtn {
+  margin: 10px auto 0 0
+}
+
+#aBack {
+  margin: 14px auto 0
+}
+
+.ok {
+  color: #1f7a3a;
+  text-align: center;
+  font-weight: 500;
+  margin-top: 14px
+}
+
+body.night .ok {
+  color: #7ad69a
+}
+
+.card h3 .badge {
+  font-size: 11px;
+  vertical-align: middle;
+  margin-inline-start: 6px
+}
+
+.hidden-user {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none
+}
+
+#pwForm .lab {
+  font-size: 15px;
+  margin: 12px 0 0
+}
+
+#pwForm .in {
+  margin-top: 6px
+}
+
+#pwForm .btn {
+  margin-top: 8px
+}
+
+.nlist li.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px
+}
+
+.nlist li.row a {
+  font-weight: 600
+}
+
+.btn.restore {
+  width: auto;
+  margin: 0;
+  padding: 8px 18px;
+  font-size: 15px
+}
