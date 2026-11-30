@@ -7,6 +7,7 @@ BASE.. are the user's own recipes (`sa7ni_mine:<email>`) in order. BASE was 18 i
 
 import json
 
+from django.contrib.auth import get_user_model
 from django.db import transaction
 from rest_framework import serializers
 
@@ -24,7 +25,7 @@ MAX_REFS = 500
 
 
 class LegacyRecipe(serializers.Serializer):
-    title = serializers.CharField(max_length=200)
+    title = serializers.CharField(max_length=200, allow_blank=True)
     category = serializers.CharField(max_length=40, required=False, allow_blank=True)
     prep_time = serializers.CharField(max_length=200, required=False, allow_blank=True)
     servings = serializers.CharField(max_length=200, required=False, allow_blank=True)
@@ -67,7 +68,7 @@ def run_import(user, payload, files):
     result = {"recipes": 0, "favorites": 0, "ratings": 0, "skipped": 0}
     created = []
     with transaction.atomic():
-        user = type(user).objects.select_for_update().get(pk=user.pk)
+        user = get_user_model().objects.select_for_update().get(pk=user.pk)
         if user.legacy_import_done:
             return None
         for item in payload.get("recipes", []):

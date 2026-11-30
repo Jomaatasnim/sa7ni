@@ -3,7 +3,9 @@ from rest_framework.permissions import SAFE_METHODS, BasePermission
 
 def is_admin(user) -> bool:
     """Admin rights come from the database (is_staff or role=admin), never from a hardcoded list."""
-    return bool(user and user.is_authenticated and user.is_active and (user.is_staff or getattr(user, "role", "") == "admin"))
+    if not (user and user.is_authenticated and user.is_active):
+        return False
+    return bool(user.is_staff or getattr(user, "role", "") == "admin")
 
 
 class IsAdmin(BasePermission):

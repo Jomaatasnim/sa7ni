@@ -8,6 +8,7 @@ Nothing about internals (tracebacks, SQL, file paths) is ever returned to the cl
 import logging
 
 from django.core.exceptions import PermissionDenied as DjangoPermissionDenied
+from django.core.exceptions import ValidationError as DjangoValidationError
 from django.http import Http404, JsonResponse
 from rest_framework import exceptions, status
 from rest_framework.response import Response
@@ -35,7 +36,7 @@ def _flatten(detail, codes):
     if isinstance(detail, list):
         items = []
         code_list = codes if isinstance(codes, list) else [codes] * len(detail)
-        for value, code in zip(detail, code_list):
+        for value, code in zip(detail, code_list, strict=False):
             if isinstance(value, (dict, list)):
                 items.append(_flatten(value, code))
             else:
@@ -49,6 +50,9 @@ def exception_handler(exc, context):
         exc = exceptions.NotFound()
     elif isinstance(exc, DjangoPermissionDenied):
         exc = exceptions.PermissionDenied()
+    elif isinstance(exc, DjangoValidationError):  # model-level validation that escaped a serializer
+        from rest_framework.fields import get_error_detail
+        exc = exceptions.ValidationError(get_error_detail(exc))
 
     response = drf_exception_handler(exc, context)
     if response is None:

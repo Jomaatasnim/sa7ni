@@ -1,0 +1,12 @@
+line-length = 120
+target-version = "py312"
+extend-exclude = ["*/migrations/*"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "S", "UP"]
+ignore = ["S101", "S105", "S106", "B904"]
+
+[lint.per-file-ignores]
+"**/tests/*" = ["S", "B"]
+"conftest.py" = ["S"]
+"config/settings/*" = ["F403", "F405"]

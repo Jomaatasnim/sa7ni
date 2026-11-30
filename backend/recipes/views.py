@@ -13,7 +13,6 @@ from rest_framework.response import Response
 from rest_framework.throttling import ScopedRateThrottle
 from rest_framework.views import APIView
 
-from core.pagination import Pagination
 from core.permissions import IsAdmin, IsOwnerOrAdminOrReadOnly, is_admin
 from notifications.services import notify, recipe_payload
 from social.models import Favorite, Rating

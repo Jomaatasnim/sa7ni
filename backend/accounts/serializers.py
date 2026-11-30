@@ -1,9 +1,19 @@
 import re
 
 from django.contrib.auth import password_validation
+from django.core.exceptions import ValidationError as DjangoValidationError
 from rest_framework import serializers
+from rest_framework.fields import get_error_detail
 
 from .models import User
+
+
+def check_password_strength(password, user, field="password"):
+    try:
+        password_validation.validate_password(password, user)
+    except DjangoValidationError as exc:
+        raise serializers.ValidationError({field: get_error_detail(exc)}) from None
+
 
 NAME_RE = re.compile(r"[<>&\"\x00-\x1f]")
 
@@ -41,7 +51,7 @@ class RegisterSerializer(serializers.Serializer):
 
     def validate(self, attrs):
         user = User(email=attrs["email"], display_name=attrs["display_name"])
-        password_validation.validate_password(attrs["password"], user)
+        check_password_strength(attrs["password"], user)
         return attrs
 
     def create(self, validated):
@@ -64,9 +74,9 @@ class ChangePasswordSerializer(serializers.Serializer):
             raise serializers.ValidationError("Current password is incorrect.", code="wrong_password")
         return value
 
-    def validate_new_password(self, value):
-        password_validation.validate_password(value, self.context["request"].user)
-        return value
+    def validate(self, attrs):
+        check_password_strength(attrs["new_password"], self.context["request"].user, "new_password")
+        return attrs
 
 
 class PasswordResetSerializer(serializers.Serializer):

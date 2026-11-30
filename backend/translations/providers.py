@@ -49,8 +49,10 @@ class MyMemoryProvider:
             params["de"] = settings.MYMEMORY_EMAIL
         if settings.MYMEMORY_KEY:
             params["key"] = settings.MYMEMORY_KEY
+        if not settings.MYMEMORY_URL.startswith("https://"):  # never file:// or plain http
+            raise TranslationError("provider URL must be https")
         url = settings.MYMEMORY_URL + "?" + urllib.parse.urlencode(params)
-        req = urllib.request.Request(url, headers={"User-Agent": "sa7ni-backend/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "sa7ni-backend/1.0"})  # noqa: S310
         try:
             with urllib.request.urlopen(req, timeout=settings.TRANSLATION_TIMEOUT) as resp:  # noqa: S310
                 body = json.loads(resp.read(1_000_000).decode("utf-8"))

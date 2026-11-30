@@ -4,13 +4,12 @@ from django.conf import settings
 from django.contrib.auth import authenticate, login, logout, update_session_auth_hash
 from django.contrib.auth.tokens import default_token_generator
 from django.core.mail import send_mail
+from django.middleware.csrf import get_token
 from django.utils.decorators import method_decorator
 from django.utils.encoding import force_bytes, force_str
 from django.utils.http import urlsafe_base64_decode, urlsafe_base64_encode
 from django.views.decorators.csrf import csrf_protect, ensure_csrf_cookie
 from django.views.decorators.debug import sensitive_post_parameters
-from django.middleware.csrf import get_token
-from django.contrib.auth import password_validation
 from drf_spectacular.utils import extend_schema, inline_serializer
 from rest_framework import serializers, status
 from rest_framework.permissions import AllowAny, IsAuthenticated
@@ -29,6 +28,7 @@ from .serializers import (
     PasswordResetSerializer,
     RegisterSerializer,
     UserSerializer,
+    check_password_strength,
 )
 
 log = logging.getLogger(__name__)
@@ -173,7 +173,7 @@ class PasswordResetConfirmView(APIView):
         if user is None or not default_token_generator.check_token(user, data["token"]):
             return Response(error_body("invalid_token", "This reset link is invalid or has expired."),
                             status=status.HTTP_400_BAD_REQUEST)
-        password_validation.validate_password(data["new_password"], user)
+        check_password_strength(data["new_password"], user, "new_password")
         user.set_password(data["new_password"])
         user.save(update_fields=["password"])
         return Response(status=status.HTTP_204_NO_CONTENT)

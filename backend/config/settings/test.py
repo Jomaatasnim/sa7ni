@@ -3,8 +3,9 @@
 import os
 
 os.environ.setdefault("DJANGO_SECRET_KEY", "test-only-secret-key-not-used-anywhere-else-0123456789abcdef")
-os.environ.setdefault("DATABASE_URL", "sqlite:///:memory:")
-os.environ.setdefault("DJANGO_ENV_FILE", "/nonexistent")
+os.environ["DATABASE_URL"] = os.environ.get("TEST_DATABASE_URL", "sqlite:///:memory:")
+os.environ["DJANGO_ENV_FILE"] = "/nonexistent"
+os.environ.pop("REDIS_URL", None)
 
 from .base import *  # noqa: E402,F401,F403
 from .base import REST_FRAMEWORK  # noqa: E402

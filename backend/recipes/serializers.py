@@ -1,6 +1,7 @@
 import json
 import re
 
+from drf_spectacular.utils import extend_schema_field
 from rest_framework import serializers
 
 from core.images import ImageRejected, process_image
@@ -21,6 +22,7 @@ def clean_text(value: str) -> str:
     return CONTROL.sub("", value or "").strip()
 
 
+@extend_schema_field(serializers.ListField(child=serializers.CharField()))
 class StringListField(serializers.Field):
     """An ordered list of non-empty strings. Accepts a JSON array, or a JSON-encoded string
     (that is how multipart/form-data requests send it)."""
