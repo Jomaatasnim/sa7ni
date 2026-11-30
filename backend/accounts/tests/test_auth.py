@@ -203,3 +203,15 @@ def test_manager_helpers(db):
 
 def test_reverse_names():
     assert reverse("auth-login") == LOGIN
+
+
+def test_set_role_command(user):
+    from django.core.management import CommandError, call_command
+    call_command("set_role", "ALICE@example.com", "admin", "--staff")
+    user.refresh_from_db()
+    assert user.is_admin and user.is_staff
+    call_command("set_role", "alice@example.com", "member")
+    user.refresh_from_db()
+    assert not user.is_admin and not user.is_staff
+    with pytest.raises(CommandError):
+        call_command("set_role", "nobody@example.com", "admin")

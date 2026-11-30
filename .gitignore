@@ -10,3 +10,4 @@ backend/staticfiles/
 htmlcov/
 .pytest_cache/
 node_modules/
+dump.rdb

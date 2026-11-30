@@ -1,8 +1,9 @@
+from csp.decorators import csp_update
 from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
-from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
+from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerSplitView
 from rest_framework.permissions import AllowAny
 
 from core.permissions import IsAdmin
@@ -20,7 +21,9 @@ api_v1 = [
     path("support/", SupportView.as_view(), name="support"),
     path("config/", ConfigView.as_view(), name="config"),
     path("schema/", SpectacularAPIView.as_view(permission_classes=docs_perm), name="schema"),
-    path("docs/", SpectacularSwaggerView.as_view(url_name="schema", permission_classes=docs_perm), name="docs"),
+    # Swagger UI injects a <style> element: allow inline *styles* (never scripts) on this page only.
+    path("docs/", csp_update({"style-src": ["'unsafe-inline'"]})(
+        SpectacularSwaggerSplitView.as_view(url_name="schema", permission_classes=docs_perm)), name="docs"),
 ]
 
 urlpatterns = [

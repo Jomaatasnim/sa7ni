@@ -35,6 +35,7 @@ INSTALLED_APPS = [
     "django.contrib.postgres",
     "rest_framework",
     "drf_spectacular",
+    "drf_spectacular_sidecar",  # Swagger UI assets served locally (strict CSP, no CDN)
     "axes",
     "csp",
     # project apps
@@ -253,6 +254,9 @@ SPECTACULAR_SETTINGS = {
     "SCHEMA_PATH_PREFIX": r"/api/v1",
     "COMPONENT_SPLIT_REQUEST": True,
     "ENUM_NAME_OVERRIDES": {"LanguageEnum": ["en", "fr", "ar"]},
+    "SWAGGER_UI_DIST": "SIDECAR",
+    "SWAGGER_UI_FAVICON_HREF": "SIDECAR",
+    "REDOC_DIST": "SIDECAR",
 }
 API_DOCS_PUBLIC = env.bool("API_DOCS_PUBLIC", default=False)
 ADMIN_URL = env.str("DJANGO_ADMIN_URL", default="admin/")
