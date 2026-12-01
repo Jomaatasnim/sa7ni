@@ -1,0 +1,73 @@
+# SA7NI stack: PostgreSQL + Redis + Django/gunicorn + nginx (front-end, media, /api proxy).
+#   cp .env.example .env   # then fill in the secrets (see README)
+#   docker compose up -d --build
+#   open http://localhost:8080
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sa7ni}
+      POSTGRES_USER: ${POSTGRES_USER:-sa7ni}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [backend]
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [backend]
+
+  web:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-sa7ni}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-sa7ni}
+      REDIS_URL: redis://redis:6379/0
+      DJANGO_SETTINGS_MODULE: config.settings.prod
+      DJANGO_NUM_PROXIES: "1"
+      DJANGO_MEDIA_ROOT: /app/media
+    volumes:
+      - media:/app/media
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    networks: [backend]
+    # not published: only nginx talks to gunicorn
+
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+    volumes:
+      - ./frontend:/srv/frontend:ro
+      - media:/srv/media:ro
+      - ./deploy/nginx/sa7ni.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/nginx/sa7ni-locations.conf:/etc/nginx/snippets/sa7ni-locations.conf:ro
+      - ./deploy/nginx/sa7ni-proxy.conf:/etc/nginx/snippets/sa7ni-proxy.conf:ro
+      - ./deploy/nginx/security-headers.conf:/etc/nginx/snippets/security-headers.conf:ro
+    depends_on:
+      web: { condition: service_healthy }
+    networks: [backend]
+
+volumes:
+  pgdata:
+  media:
+
+networks:
+  backend:

@@ -1,0 +1,714 @@
+[
+ {
+  "seed_key": "kosksi-bedjej",
+  "order": 0,
+  "title": "Kosksi bedjej",
+  "author": "Rania jamel",
+  "rating_avg": 4.5,
+  "rating_count": 21,
+  "image": "kosksi-bedjej.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Chicken Couscous",
+   "fr": "Couscous au poulet",
+   "ar": "كسكسي بالدجاج"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "300 gr de couscous fin",
+   "4 morceaux de poulet",
+   "Pois chiches mous",
+   "1 gros oignon",
+   "1 pomme de terre",
+   "1/2 verre d'huile d'olive",
+   "1 c. à café de coriandre en poudre",
+   "1 c. à café de curcuma",
+   "1/2 c. à soupe de harissa",
+   "2 c. à soupe de tomates en conserve",
+   "1.5 c. à café de piment rouge en poudre",
+   "20 ml d'huile de tournesol"
+  ],
+  "steps": [
+   "Dans le bas du couscoussier, faire revenir l'oignon, le poulet et les épices dans l'huile d'olive pendant 10 minutes.",
+   "Ajouter les tomates, l'harissa et les pois chiches, faire revenir encore 3 minutes. Ajouter 300 mL d'eau et laisser mijoter pendant 20 minutes.",
+   "Éplucher la pomme de terre et la laver.",
+   "Mettre le couscous dans un saladier avec une demi-cuillère à café de sel, l'huile de tournesol et 50 mL d'eau. Laisser reposer jusqu'à ce que les 20 minutes précédentes soient écoulées.",
+   "Une fois les 20 minutes dépassées, émietter le couscous entre les mains pour séparer les graines. Cette étape consiste à frotter le couscous entre les mains jusqu'à ce qu'il n'y ait plus de graines collées.",
+   "Ajouter la pomme de terre et 600 mL d'eau à la sauce.",
+   "Mettre le couscous dans la partie supérieure du couscoussier et le faire cuire à la vapeur de la sauce une première fois pendant 15 minutes.",
+   "Retirer le couscous de sa cuisson, le mettre dans un saladier sans décoller les graines qui restent collées au couscoussier, il est préférable de les jeter avant de remettre le couscous.",
+   "Ajouter 200 mL d'eau à la sauce et remettre le couscous cuire à la vapeur pendant encore 15 à 20 minutes.",
+   "Mettre le haut du couscoussier par-dessus le couscous et verser les 2/3 de la sauce. Laisser reposer pendant 5 mn puis mélanger délicatement.",
+   "Si le couscous vous semble encore sec, rajouter un peu de sauce.",
+   "Dresser un beau plat."
+  ]
+ },
+ {
+  "seed_key": "cheesecake",
+  "order": 1,
+  "title": "Cheesecake",
+  "author": "Tasnim Jomaa",
+  "rating_avg": 4.9,
+  "rating_count": 37,
+  "image": "cheesecake.jpg",
+  "category": "Desserts",
+  "title_i18n": {
+   "en": "Cheesecake",
+   "fr": "Cheesecake",
+   "ar": "تشيز كيك"
+  },
+  "prep_time": "25 min (cuisson 1 h 50, repos 1 h)",
+  "servings": "6 Personnes",
+  "ingredients": [
+   "200 gr de biscuits moulus",
+   "50 gr de beurre fondu",
+   "600 gr de fromage frais",
+   "1 citron",
+   "3 œufs",
+   "25 gr de farine ou maïzena",
+   "20 cl de lait",
+   "150 gr de sucre",
+   "100 gr de crème fraîche épaisse"
+  ],
+  "steps": [
+   "Mélangez la poudre de biscuit avec le beurre fondu, étalez au fond d'un moule à bords amovibles, tassez, et passez 10 minutes au four à 180°C.",
+   "Battez le fromage frais quelques secondes, ajoutez la crème fraîche, battez, ajoutez le zeste de citron, le sucre, les œufs 1 par 1.",
+   "Ajoutez la farine tamisée puis enfin le lait.",
+   "Versez par dessus la base de gâteau au biscuit.",
+   "Faites chauffer le four à 210°C, enfournez le cheesecake pour 10 minutes, puis baissez le four à 90°C pendant 1 heure.",
+   "Laissez le cheesecake encore 1 heure dans le four éteint, puis après l'avoir laissé tiédir, placez-le au frais jusqu'au lendemain."
+  ]
+ },
+ {
+  "seed_key": "orange-juice",
+  "order": 2,
+  "title": "Orange Juice",
+  "author": "Amira dhaoui",
+  "rating_avg": 4.7,
+  "rating_count": 19,
+  "image": "3asir.jpg",
+  "category": "Drinks",
+  "title_i18n": {
+   "en": "Orange Juice",
+   "fr": "Jus d'orange",
+   "ar": "عصير البرتقال"
+  },
+  "prep_time": "5 min",
+  "servings": "2 Personnes",
+  "ingredients": [
+   "4 oranges",
+   "Sucre (facultatif)",
+   "Glaçons"
+  ],
+  "steps": [
+   "Presser les oranges.",
+   "Ajouter le sucre si besoin et mélanger.",
+   "Servir avec des glaçons."
+  ]
+ },
+ {
+  "seed_key": "ma9rouna-bel-bagri",
+  "order": 3,
+  "title": "Ma9rouna bel bagri",
+  "author": "Dali Mohamed",
+  "rating_avg": 4.5,
+  "rating_count": 21,
+  "image": "ma9rouna-bagri.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Pasta with Beef",
+   "fr": "Pâtes à la viande de bœuf",
+   "ar": "معكرونة باللحم البقري"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "2 morceaux de viande de bœuf",
+   "250 gr de pâte fell",
+   "4 c. à soupe de concentré de tomate",
+   "1 pomme de terre coupée en 4",
+   "2 piments verts",
+   "50 gr de pois chiches déjà trempés",
+   "1 c. à soupe de harissa arbi",
+   "2 c. à café de harissa",
+   "2 c. à café de paprika",
+   "3 c. à café de tabel",
+   "Ail haché",
+   "2 feuilles de laurier",
+   "Huile",
+   "Sel et poivre"
+  ],
+  "steps": [
+   "Dans un faitout, verser l'huile et mettre les morceaux de viande de bœuf et la tomate concentrée.",
+   "Puis verser un peu d'eau chaude.",
+   "Ajouter l'harissa arbi, tabel, paprika, les feuilles de laurier et les pois chiches.",
+   "Mélanger, couvrir d'eau et laisser cuire.",
+   "Ajouter ensuite l'harissa, pomme de terre et ail. Saler et poivrer.",
+   "Après cuisson de la viande, mettre les piments.",
+   "Entre temps, cuire les pâtes dans l'eau bouillante salée, puis les égoutter.",
+   "La sauce est prête, il ne reste plus que la mélanger avec les pâtes préalablement cuites en laissant de côté les morceaux de viande, la pomme de terre, le piment et les pois chiches.",
+   "Dresser en mettant dessus morceaux de viande et de pomme de terre et les piments."
+  ]
+ },
+ {
+  "seed_key": "mar9et-loubya",
+  "order": 4,
+  "title": "Mar9et loubya",
+  "author": "Mariem Taha",
+  "rating_avg": 4.8,
+  "rating_count": 32,
+  "image": "loubya.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "White Bean Stew",
+   "fr": "Ragoût de haricots blancs",
+   "ar": "مرقة اللوبيا"
+  },
+  "prep_time": "35 min",
+  "servings": "4 Personnes",
+  "ingredients": [
+   "Viande hachée",
+   "haricots blancs déjà trempés la veille",
+   "oignon haché",
+   "poivrons",
+   "1 c. à café d'ail haché",
+   "sel et poivre",
+   "tabel",
+   "paprika",
+   "harissa arbi",
+   "l'huile"
+  ],
+  "steps": [
+   "Préparer les boulettes de viande: dans un bol mettre la viande hachée et assaisonner d'ail, coriandre, paprika, harissa arbi, menthe séchée, sel, poivre et un filet d'huile.",
+   "Mélanger et former les boulettes",
+   "Préparer la sauce: dans une marmite, faire chauffer l'huile et frire les poivrons puis ajouter les boulettes de viande et faire cuire",
+   "Retirer les boulettes et les poivrons de la marmite et réserver.",
+   "Puis y faire revenir l'oignon haché, ajouter le concentrée de tomate et l'harissa arbi.",
+   "Couvrir d'eau, incorporer les haricots et assaisonner de tabel, poivre, paprika et laisser cuire.",
+   "Après le cuisson des haricots remettre les boulettes de viande et enfin de cuisson ajouter les variantes"
+  ]
+ },
+ {
+  "seed_key": "brik",
+  "order": 5,
+  "title": "Brik",
+  "author": "Arwa Saad",
+  "rating_avg": 4.8,
+  "rating_count": 32,
+  "image": "brik.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "Brik",
+   "fr": "Brik",
+   "ar": "بريك"
+  },
+  "prep_time": "40 min",
+  "servings": "4 Personnes",
+  "ingredients": [
+   "4 feuilles de malsouka",
+   "4 œufs",
+   "1 boîte de thon émietté",
+   "1 petit oignon haché",
+   "1 poignée de persil haché",
+   "1 c. à soupe de câpres",
+   "50 gr de fromage râpé",
+   "Sel et poivre",
+   "Huile de friture",
+   "1 citron"
+  ],
+  "steps": [
+   "Mélanger le thon, l'oignon, le persil, les câpres et le fromage râpé. Assaisonner de sel et de poivre.",
+   "Plier une feuille de malsouka en deux et déposer au centre 1/4 de la farce en formant un petit nid.",
+   "Casser un œuf entier au milieu de la farce.",
+   "Replier rapidement la feuille en triangle et coller les bords avec un peu d'eau ou de farine délayée.",
+   "Faire chauffer l'huile et y faire frire la brik 1 à 2 minutes de chaque côté, en l'arrosant d'huile pour que le blanc cuise tandis que le jaune reste coulant.",
+   "Égoutter sur du papier absorbant et servir chaude avec un quartier de citron."
+  ]
+ },
+ {
+  "seed_key": "lablebi",
+  "order": 6,
+  "title": "Lablebi",
+  "author": "Sami Ben Ali",
+  "rating_avg": 4.6,
+  "rating_count": 25,
+  "image": "lablebi.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "Lablebi",
+   "fr": "Lablebi",
+   "ar": "لبلابي"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "200 gr de pois chiches déjà trempés la veille",
+   "Cumin",
+   "Pain rassis",
+   "Petites câpres",
+   "Olives",
+   "Ail",
+   "Citron",
+   "1 boîte de thon",
+   "2 œufs",
+   "Huile d'olive",
+   "Harissa arbi"
+  ],
+  "steps": [
+   "Mettre dans une casserole les pois chiches avec leur eau, saler.",
+   "Ajouter 1 L d'eau et laisser cuire une dizaine de minutes.",
+   "Écraser 2 gousses d'ail, ajouter dans la casserole, avec une bonne cc de tabel (karouia).",
+   "Pendant ce temps, couper du pain rassis en petits morceaux et remplir 2 grands bols.",
+   "Casser 2 œufs dans la soupe, et laisser pocher quelques instants, puis éteindre le feu. L'œuf doit rester coulant à l'intérieur.",
+   "Déposer immédiatement un œuf sur le dessus de chaque bol, puis arroser tout autour avec la soupe et les pois chiches.",
+   "Sur chaque bol, ajouter une grosse cs de harissa, une cs de cumin moulu, du thon, des câpres, des olives.",
+   "Passer sur le dessus un filet d'huile d'olive vierge et presser un quart de citron.",
+   "Mélanger le tout puis déguster à la cuillère."
+  ]
+ },
+ {
+  "seed_key": "chakchouka",
+  "order": 7,
+  "title": "Chakchouka",
+  "author": "Rim Gharbi",
+  "rating_avg": 4.7,
+  "rating_count": 28,
+  "image": "chakchouka.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Shakshuka",
+   "fr": "Chakchouka",
+   "ar": "شكشوكة"
+  },
+  "prep_time": "25 min",
+  "servings": "3 Personnes",
+  "ingredients": [
+   "Eggs",
+   "Tomatoes",
+   "Green peppers",
+   "Onion",
+   "Olive oil, spices"
+  ],
+  "steps": [
+   "Cut:|Chop the onion, tomatoes and peppers.",
+   "Cook the vegetables:|Fry onion and peppers, then add tomatoes and spices.",
+   "Add eggs:|Make small holes and crack the eggs into the sauce.",
+   "Finish:|Cover and cook until the eggs are set."
+  ]
+ },
+ {
+  "seed_key": "slata-machwiya",
+  "order": 8,
+  "title": "Slata machwiya",
+  "author": "Hela Mansour",
+  "rating_avg": 4.4,
+  "rating_count": 17,
+  "image": "slata-machwiya.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "Grilled Salad (Mechouia)",
+   "fr": "Salade mechouia",
+   "ar": "سلطة مشوية"
+  },
+  "prep_time": "50 min",
+  "servings": "5 Personnes",
+  "ingredients": [
+   "5 tomates",
+   "10 poivrons",
+   "2 piments verts",
+   "Oignons",
+   "Gousses d'ail",
+   "100 gr de thon émietté",
+   "100 gr d'olives",
+   "Huile d'olive",
+   "Jus d'1 petit citron",
+   "1 c. à café de menthe séchée",
+   "1 c. à café de carvi",
+   "1 c. à café de coriandre moulue",
+   "Sel",
+   "Câpres",
+   "1 œuf dur"
+  ],
+  "steps": [
+   "Mettre les poivrons, les tomates, les oignons, les piments et les gousses d'ail sur une plaque. Les faire griller dans le four ou au barbecue.",
+   "Une fois les légumes grillés de tous les côtés, les mettre dans un sac plastique puis les éplucher et les écraser.",
+   "Assaisonner avec la coriandre, la menthe et le carvi moulus. Ajouter le jus de citron et l'huile d'olive. Saler.",
+   "Dresser dans un plat de service et décorer de thon, d'olives et d'œuf dur."
+  ]
+ },
+ {
+  "seed_key": "ma9rou4",
+  "order": 9,
+  "title": "Ma9rou4",
+  "author": "Youssef Jlassi",
+  "rating_avg": 4.9,
+  "rating_count": 41,
+  "image": "ma9rou4.jpg",
+  "category": "Desserts",
+  "title_i18n": {
+   "en": "Makroudh",
+   "fr": "Makroud",
+   "ar": "مقروض"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "1 kilogram of semolina",
+   "250 grams of flour (farina)",
+   "500 grams of ground dates",
+   "200 grams of sesame (jalajlan)",
+   "1/2 sachet of bicarbonate",
+   "1/2 bag of baking powder",
+   "250 grams of sugar",
+   "1/2 teaspoon of cinnamon",
+   "1/2 tablespoon of orange peel powder mixed with a little oil",
+   "1/2 lemon",
+   "1 liter of oil for frying"
+  ],
+  "steps": [
+   "Filling: mix the cinnamon and the orange peel well.",
+   "Add the ground dates and mix well until you get a dough.",
+   "Divide the filling dough into small, equal balls and set aside.",
+   "Dough: mix the flour, bicarbonate and baking powder well in a bowl and set aside.",
+   "Empty the semolina into another bowl and pour a cup of hot oil over it.",
+   "Add the flour mixture and mix.",
+   "Pour in water gradually while mixing until you get a cohesive dough, then divide it into equal balls and set aside.",
+   "Syrup: put the sugar in a pot and add the juice of half a lemon.",
+   "Add a little water and bring to a boil until the syrup changes colour and turns golden.",
+   "Remove the pot from the heat and set aside.",
+   "Shaping: spread a ball of dough flat in a rectangular shape.",
+   "Shape a ball of filling into a finger and place it on the dough so that the filling is narrower than the dough.",
+   "Roll the dough, then press the makroudh mold on its surface.",
+   "Remove the mold and cut the dough along the pattern.",
+   "Pour the oil into a frying pan and heat it.",
+   "Take the makroudh out of the pan and place it on a paper towel or in a colander to get rid of the oil.",
+   "Soak the makroudh in the syrup, then put it on a serving dish and sprinkle it with sesame."
+  ]
+ },
+ {
+  "seed_key": "bambalouni",
+  "order": 10,
+  "title": "Bambalouni",
+  "author": "Souha braik",
+  "rating_avg": 4.6,
+  "rating_count": 23,
+  "image": "bambalouni.jpg",
+  "category": "Breakfast",
+  "title_i18n": {
+   "en": "Bambalouni",
+   "fr": "Bambalouni",
+   "ar": "بمبلوني"
+  },
+  "prep_time": "1 h 15",
+  "servings": "6 Personnes",
+  "ingredients": [
+   "Flour",
+   "Yeast",
+   "Sugar",
+   "Milk",
+   "Oil for frying"
+  ],
+  "steps": [
+   "Prepare the dough:|Mix flour, yeast, sugar and warm milk.",
+   "Rest:|Cover and let it rise for 1 hour.",
+   "Shape:|Make small rings or balls.",
+   "Fry:|Fry until golden and puffy.",
+   "Serve:|Roll in sugar and serve warm."
+  ]
+ },
+ {
+  "seed_key": "the-aux-pignons",
+  "order": 11,
+  "title": "Thé aux pignons",
+  "author": "Oussama Dridi",
+  "rating_avg": 4.8,
+  "rating_count": 30,
+  "image": "tey.jpg",
+  "category": "Drinks",
+  "title_i18n": {
+   "en": "Tea with Pine Nuts",
+   "fr": "Thé aux pignons",
+   "ar": "شاي بالصنوبر"
+  },
+  "prep_time": "15 min",
+  "servings": "4 Personnes",
+  "ingredients": [
+   "Green tea",
+   "Fresh mint",
+   "Sugar",
+   "Pine nuts",
+   "Boiling water"
+  ],
+  "steps": [
+   "Rinse the tea:|Pour boiling water on the tea and discard it.",
+   "Brew:|Add fresh water, mint and sugar and boil.",
+   "Serve:|Pour from high into glasses and add pine nuts."
+  ]
+ },
+ {
+  "seed_key": "ojja-merguez",
+  "order": 12,
+  "title": "Ojja Merguez",
+  "author": "Moez mohamed",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "ojja-merguez.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "Merguez Ojja",
+   "fr": "Ojja merguez",
+   "ar": "عجة بالمرقاز"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "Merguez",
+   "Pulpes de tomate",
+   "1 oignon haché",
+   "1 poivron",
+   "Ail haché",
+   "1 c. à soupe de harissa arbi",
+   "1.5 c. à café de paprika",
+   "1 c. à soupe de harissa",
+   "1 c. à café de tabel",
+   "Menthe séchée",
+   "Huile d'olive",
+   "Sel et poivre",
+   "Œufs"
+  ],
+  "steps": [
+   "Dans une poêle, faire revenir l'oignon et les merguez dans l'huile d'olive.",
+   "Ajouter les pulpes de tomate et l'harissa. Assaisonner de sel et de poivre.",
+   "Verser un peu d'eau chaude, ajouter l'ail haché et laisser cuire sur un feu doux.",
+   "Couper le poivron en lamelles et l'ajouter à la sauce avec le tabel et la paprika. Laisser cuire.",
+   "En fin de cuisson ajouter la menthe séchée.",
+   "Faire de petits puits avec une cuillère dans la sauce, casser les œufs par-dessus et les laisser cuire (ne pas mélanger) pendant quelques minutes.",
+   "Servir."
+  ]
+ },
+ {
+  "seed_key": "kosksi-bel-3osben",
+  "order": 13,
+  "title": "Kosksi bel 3osben",
+  "author": "Samia youssef",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "kosksi-3osben.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Couscous with Osban",
+   "fr": "Couscous aux osbane",
+   "ar": "كسكسي بالعصبان"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "1 blanc de poulet coupé en petits cubes",
+   "100 gr de foie coupé",
+   "2 boyaux du mouton (Mosran)",
+   "1 botte de persil",
+   "1 botte d'épinards",
+   "3 carottes",
+   "Petits pois",
+   "Menthe sèche hachée",
+   "1 oignon",
+   "1 filet d'huile",
+   "3 gousses d'ail",
+   "1 c. à café de coriandre moulue ou (ras el hanout)",
+   "1 c. à café de paprika",
+   "1 c. à café de sel, poivre et curcuma",
+   "1 c. à soupe de concentré de tomate",
+   "1 c. à soupe d'harissa"
+  ],
+  "steps": [
+   "Découpez le blanc de poulet et le foie en petits dés.",
+   "Laver, éplucher et hacher l'oignon, l'ail, le persil et les épinards.",
+   "Couper les carottes en petits dés et les mélanger dans un grand bol avec les épinards, le persil, l'oignon, les carottes et les petits pois.",
+   "Ajouter ensuite le blanc de poulet et le foie.",
+   "Mettre les épices : l'ail, la menthe sèche, la coriandre, paprika, sel, poivre et curcuma, ajouter ensuite le concentré de tomate et la harissa.",
+   "Verser un filet d'huile et mélanger le tout.",
+   "Farcir le Mosran.",
+   "Dès que la vapeur se dégage du couscoussier. Retirer la graine, la vider dans un grand plat, verser la sauce sur le couscous et bien mélanger.",
+   "Dresser le couscous dans un grand plat puis disposer harmonieusement par-dessus le osben et les légumes."
+  ]
+ },
+ {
+  "seed_key": "kosksi-bel7am",
+  "order": 14,
+  "title": "Kosksi bel7am",
+  "author": "Sana dridi",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "kosksibel7am.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Lamb Couscous",
+   "fr": "Couscous à l'agneau",
+   "ar": "كسكسي باللحم"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "1 كيلوغرام لحم خروف",
+   "1 بصلة كبيرة",
+   "3 ملعقة طعام معجون طماطم",
+   "3 ملعقة طعام فلفل أحمر مرحي",
+   "1/2 ملعقة قهوة فلفل أسود",
+   "ملح",
+   "2 فنجان زيت",
+   "الكسكسي :",
+   "1 كيلوغرام كسكسي",
+   "2 ملعقة طعام زيت زيتون",
+   "ماء",
+   "للزينة :",
+   "200 غرام حمص منقوع مسبقا في الماء",
+   "100 غرام زبيب (عنب مجفف)",
+   "1/2 ملعقة قهوة كركم",
+   "بيض مسلوق",
+   "فلفل أخضر مقلي"
+  ],
+  "steps": [
+   "نقطع اللحم ونقوم بتبليله مع نصف كمية معجون الطماطم، الفلفل الأحمر المرحي والملح ونخلط المكونات جيدا مع القليل من الماء.",
+   "نترك اللحم المتبل جانبا حتى يمتص جميع التوابل.",
+   "تحضير الصلصة : نسكب الزيت في قدر ونضيف البصل ونتركه يتقلى جيدا ونضيف اللحم المتبل.",
+   "نضيف ما تبقى من معجون الطماطم، الفلفل الأحمر المرحي والفلفل الأسود ونضيف القليل من الماء ونترك الصلصة تطهى على نار هادئة مدة 10 دقائق.",
+   "تحضير الكسكسي : نسكب الكسكسي في وعاء ونضيف القليل من الزيت ونرشه بنصف كوب من الماء ثم نفتته جيدا حتى نفصل حبات الكسكسي عن بعضها البعض.",
+   "نضيف لتر من الماء الساخن للقدر وعندما يبدأ بالغليان نضع الكسكسي من فوق في كسكاس يطهى على البخار.",
+   "بعد 20 دقيقة نسكب الكسكسي في إناء ونرشه بالقليل من الماء ونفتته جيدا ثم نرجعه ليطهى مرة ثانية على البخار.",
+   "عندما يجهز الكسكسي نضعه في إناء متسع ونفتته جيداً، نتأكد من أن الصلصة واللحم جاهز.",
+   "تحضير الحمص : نغلي الحمص في الماء مع الكركم و القليل من الملح.",
+   "تحضير الزبيب : ننقع الزبيب مدة ساعة في الماء ثم نغليه مدة 5 دقائق.",
+   "نصفي الحمص والزبيب من الماء، نخلطهم ثم نسكب فوقهم القليل من صلصة الكسكسي.",
+   "نضيف الصلصة للكسكسي شيئاً فشيئاً حتى يسقى جيداً ويصبح أحمر اللون ونغطيه ونتركه يرتاح على جنب، بعد 5 دقائق نضع الكسكسي في طبق تقديم نضيف الحمص والزبيب، نرصف اللحم والبيض والفلفل الأخضر المقلي."
+  ]
+ },
+ {
+  "seed_key": "roz-jerbi",
+  "order": 15,
+  "title": "Roz jerbi",
+  "author": "Tasnim Jomaa",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "roz-jerbi.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Djerba Rice",
+   "fr": "Riz djerbien",
+   "ar": "رز جربي"
+  },
+  "prep_time": "30 min (cuisson 1 h)",
+  "servings": "2 Personnes",
+  "ingredients": [
+   "Riz",
+   "Viande et foie coupés en petits morceaux",
+   "2 c. à soupe de concentré de tomate",
+   "1 oignon haché",
+   "1 carotte coupée en petits cubes",
+   "1 poivron",
+   "Piments de cayenne",
+   "1 poignée de petits pois",
+   "1 poignée de pois chiches déjà trempés",
+   "Persil haché",
+   "Épinards hachés",
+   "Menthe séchée",
+   "1 c. à café de paprika",
+   "1 c. à café de tabel",
+   "1 c. à café de curcuma",
+   "1 c. à soupe de harissa arbi",
+   "Ail haché",
+   "Huile d'olive",
+   "Sel et poivre"
+  ],
+  "steps": [
+   "Mettre de l'eau jusqu'à mi hauteur du bas du couscoussier et mettre à chauffer sur un feu moyen.",
+   "En parallèle, verser dans un grand saladier un filet d'huile et ajouter la paprika, tabel, curcuma, sel, poivre, ail, harissa arbi et la tomate concentrée. Mélanger.",
+   "Incorporer le riz et les morceaux de viande et de foie.",
+   "Ajouter les épinards, le persil, l'oignon, la carotte, les petits pois, la menthe séchée et les pois chiches. Mélanger bien.",
+   "Lorsque tout est bien mélangé, mettre dans le haut du couscoussier et faire cuire à feu moyen en mélangeant régulièrement.",
+   "Dresser dans un plat et décorer de poivron frit et de piment de cayenne."
+  ]
+ },
+ {
+  "seed_key": "mlou5iya",
+  "order": 16,
+  "title": "Mlou5iya",
+  "author": "Moufida bouzid",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "mloukhiya.jpg",
+  "category": "Dinner",
+  "title_i18n": {
+   "en": "Mloukhiya",
+   "fr": "Mloukhiya",
+   "ar": "ملوخية"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "150 gr de mloukhia",
+   "500 gr de viande de bœuf coupée en morceaux",
+   "1 c. à café de concentré de tomate",
+   "1 c. à café de harissa arbi",
+   "2 feuilles de laurier",
+   "1 oignon haché",
+   "Ail",
+   "Eau chaude",
+   "1 c. à café de tabel",
+   "Huile",
+   "Paprika",
+   "Sel"
+  ],
+  "steps": [
+   "Assaisonner la viande d'ail, de harissa arbi, feuilles de laurier, paprika, tabel, l'huile, mélanger et laisser mariner. Vous pouvez faire ceci la veille de votre mloukhia ce sera encore meilleur !",
+   "Verser la poudre de mloukhia dans une marmite et la couvrir d'huile. Mélanger.",
+   "Ajouter l'oignon, le concentré de tomate et les feuilles de laurier, faire revenir en mélangeant.",
+   "Verser une louche d'eau chaude, remuer, reverser une autre louche, remuer et ce jusqu'à l'obtention d'une sauce pas trop liquide mais surtout pas crémeuse non plus, consistance d'une soupe légère : la sauce épaissira lors de la cuisson.",
+   "Couvrir et laisser cuire 5 h minimum à feu doux en remuant de temps à autre et ajouter un peu d'eau si vous trouvez la préparation trop épaisse.",
+   "Ajouter vos morceaux de viandes et le reste de la mixture.",
+   "Quand la cuisson est terminée vous devez voir l'huile remonter à la surface.",
+   "La mloukhia est cuite lorsqu'une couche d'huile remonte à la surface."
+  ]
+ },
+ {
+  "seed_key": "kammouniya",
+  "order": 17,
+  "title": "Kammouniya",
+  "author": "Rahma seyel",
+  "rating_avg": 0,
+  "rating_count": 0,
+  "image": "kammouniya.jpg",
+  "category": "Lunch",
+  "title_i18n": {
+   "en": "Kammouniya",
+   "fr": "Kamounia",
+   "ar": "كمونية"
+  },
+  "prep_time": "",
+  "servings": "",
+  "ingredients": [
+   "2 c. à soupe de tomate concassée",
+   "Viande de bœuf coupée en cubes",
+   "Foie et abats coupés en cubes",
+   "Oignon",
+   "1 c. à café d'ail haché",
+   "1 c. à café de cumin",
+   "Sel et poivre",
+   "1 c. à café de curcuma",
+   "2 poivrons verts",
+   "1 c. à café de tabel",
+   "1 c. à café de farine",
+   "Huile",
+   "1 poivron rouge séché",
+   "Persil haché"
+  ],
+  "steps": [
+   "Faire revenir l'oignon et le poivron séché dans l'huile.",
+   "Entre temps, assaisonner la viande et les abats de tabel, sel, poivre et curcuma.",
+   "Mettre la viande et les abats dans la marmite avec un peu de farine et faire revenir.",
+   "Incorporer les tomates concassées et laisser cuire.",
+   "Après cuisson de la viande ajouter les poivrons et le cumin.",
+   "Laisser sur le feu 5 minutes puis dresser dans un plat et parsemer de persil haché."
+  ]
+ }
+]
